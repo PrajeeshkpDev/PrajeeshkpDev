@@ -14,7 +14,7 @@ I’m a **MERN Stack Developer** who enjoys building modern, responsive, and use
 ### 🧑‍💻 Tech Stack
 
 **Frontend**
-React.js • JavaScript • TypeScript • HTML • CSS • Tailwind CSS
+React.js • JavaScript • TypeScript • HTML • CSS • Tailwind CSS • Motion.js
 
 **Backend**
 Node.js • Express.js • REST APIs • JWT
@@ -23,7 +23,7 @@ Node.js • Express.js • REST APIs • JWT
 MongoDB • Mongoose
 
 **Tools**
-Git • GitHub • VS Code
+Git • GitHub • VS Code 
 
 ### 📌 Featured Projects
 
